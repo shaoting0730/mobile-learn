@@ -15,3 +15,4 @@
  [ Android activity生命周期 ]( https://github.com/shaoting0730/mobile-learn/blob/master/Android/activity%E7%94%9F%E5%91%BD%E5%91%A8%E6%9C%9F.jpg )    <br/>
  [ Android fragment生命周期 ]( https://github.com/shaoting0730/mobile-learn/blob/master/Android/fragment%E7%94%9F%E5%91%BD%E5%91%A8%E6%9C%9F.jpg )    <br/>
  [ ViewBinding的使用 ]( https://developer.android.com/topic/libraries/view-binding?hl=zh-cn#groovy )    <br/>
+ [ 跨平台应用程序开发最流行的 6 种框架：Kotlin Multiplatform ]( https://kotlin.liying-cn.net/cross-platform-frameworks.html#3-ui-customization )    <br/>
